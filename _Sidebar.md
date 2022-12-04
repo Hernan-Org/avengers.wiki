@@ -1,6 +1,6 @@
 # Header
-[Home](Home)
-[Contact](Contact)
+1. [Home](Home)
+2. [Contact](Contact)
 
 
 ## Body
