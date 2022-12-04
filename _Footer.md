@@ -1,1 +1,1 @@
-## Esto es el Footer![](https://colegiomilagrosdedios.edu.pe/wp-content/uploads/2018/08/footer-img.png)
+![](https://colegiomilagrosdedios.edu.pe/wp-content/uploads/2018/08/footer-img.png)
